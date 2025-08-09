@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.demo{
+    position: relative;
+    z-index: 1;
+    font-size: 30px;
+    font-weight: 600;display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.demo::before{
+    position: absolute;
+    z-index: -1;
+    content: "";
+    width: 160px;
+    height: 55px;
+    border: 2px solid black;
+    transition: transform .7s linear;
+    background-color: black;
+    border-radius: 5px;
+}
+.demo:hover::before{
+    transform: translateY(-15px) translateX(10px);
+}
+.demo::after{
+    position: absolute;
+    z-index: 1;
+    content: "";
+    width: 160px;
+    height: 55px;
+    box-shadow: 0px 0px 4px 4px grey;
+    transition: tr;
+}

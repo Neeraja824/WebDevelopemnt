@@ -1,0 +1,20 @@
+.Hero{
+    border-top: 3px;
+    border-top-color: gray;
+    border-top-style: solid;
+}
+.Hero{
+    border-right: 5px;
+    border-right-color: yellowgreen;
+    border-right-style: dashed;
+}
+.Hero{
+    border-bottom: 10px;
+    border-bottom-color: plum;
+    border-bottom-style: groove;
+}
+.Hero{
+    border-left: 4px;
+    border-left-color: blue;
+    border-left-style: dotted;
+}

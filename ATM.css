@@ -1,0 +1,92 @@
+.card{
+    width: 400px;
+    height: 250px;
+    border: 2px solid black;
+    background-color: rgb(113, 4, 4);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+}
+.name{
+    font-size: 18px;
+    color: #eee;
+    top: 10px;
+    position: absolute;
+}
+.chip{
+    width: 50px;
+    height: 30px;
+    background-image: url("./chip1.png");
+    bottom: 150px;
+    position: absolute;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.label{
+    position: absolute;
+    top: 40px;
+    right: 30px;
+    font-size: 36px;
+    font-weight: bold;
+    color: #eee;
+}
+.label1{
+    position: absolute;
+    top: 80px;
+    right: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #eee;
+}
+.number{
+    position: absolute;
+    font-size: 20px;
+    color: #eee;
+    left: 120px;
+    bottom: 90px;
+}
+.name1{
+    position: absolute;
+    font-size: 20px;
+    color: #eee;
+    left: 180px;
+    bottom: 115px;
+
+}
+.holder{
+    position: absolute;
+    font-size: 18px;
+    color: #eee;
+    bottom: 40px;
+    left: 30px;
+}
+.classred {
+    width: 40px;
+    height: 40px;
+    bottom: 10px;
+    border-radius: 50%;
+    position: absolute;
+    background-color: orange;
+    left: 300px;
+    z-index: 2;
+}
+.classyellow {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: absolute; /* Add this if missing */
+    background-color: #eb001b;
+    left: 320px;
+    z-index: 1;
+    bottom: 10px;
+}
+.tag{
+    position: absolute;
+    font-size: 18px;
+    color: #eee;
+    bottom: 10px;
+    left: 215px;
+}

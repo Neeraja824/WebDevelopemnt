@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+body{
+    background-image: linear-gradient(white);
+    animation: myanimat 10s linear infinite alternate;
+}
+@keyframes myanimat{
+    0%{
+        background-image: linear-gradient(white);
+    }
+    100%{
+        background-image: linear-gradient(black,rgb(2, 2, 41));
+    }
+}
+.road{
+    width: 100%;
+    height: 150px;
+    border: 2px solid green;
+    position: absolute;
+    top: 560px;
+    background-color: green;
+}
+.sun{
+    width: 120px;
+    height: 120px;
+    border: 1px solid yellow;
+    border-radius: 50%;
+    position: absolute;
+    left: 1200px;
+    top: 40px;
+    background-image: linear-gradient(red,yellow,orange);
+    animation: suntomoon 10s linear infinite alternate;
+}
+@keyframes suntomoon {
+    0% {
+        background-image: linear-gradient(red, yellow, orange);
+        border: 1px solid yellow;
+        box-shadow: 0 0 30px yellow;
+    }
+    100% {
+        background-image: radial-gradient(circle, white, gray, black);
+        border: 1px solid grey;
+        box-shadow: 0 0 30px grey;
+    }
+}
+.t1{
+    width: 50px;
+    height: 150px;
+    position: absolute;
+    border: 1px solid brown;
+    left: 120px;
+    top: 410px;
+    background-image: linear-gradient(rgb(86, 6, 6));
+}
+.t2{
+    width: 50px;
+    height: 150px;
+    position: absolute;
+    border: 1px solid brown;
+    left: 400px;
+    top: 410px;
+    background-image: linear-gradient(rgb(86, 6, 6));
+}
+.leaf1{
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgb(9, 71, 9);
+    border-radius: 50%;
+    position: absolute;
+    top: 350px;
+    left: 70px;
+    background-color: rgb(9, 71, 9);
+}
+.leaf2{
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgb(9, 71, 9);
+    border-radius: 50%;
+    position: absolute;
+    top: 350px;
+    left: 140px;
+    background-color: rgb(9, 71, 9);
+}
+.leaf3{
+    width: 70px;
+    height: 70px;
+    border: 1px solid rgb(9, 71, 9);
+    border-radius: 50%;
+    position: absolute;
+    top: 300px;
+    left: 110px;
+    background-color: rgb(9, 71, 9);
+}
+.lea1{
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgb(9, 71, 9);
+    border-radius: 50%;
+    background-color: rgb(9, 71, 9);
+    top: 350px;
+    left: 350px;
+}
+.lea2{
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgb(9, 71, 9);
+    border-radius: 50%;
+    background-color: rgb(9, 71, 9);
+    top: 270px;
+    left: 420px;
+}
+.lea3{
+    width: 70px;
+    height: 70px;
+    border: 1px solid rgb(9, 71, 9);
+    border-radius: 50%;
+    background-color: rgb(9, 71, 9);
+    left: 390px;
+    top: 140px;
+}
+.car img{
+    width: 260px;
+    height: 230px;
+    position: absolute;
+    top: 390px;
+    left: 1000px;
+    animation: mycar 3s linear infinite;
+}
+@keyframes mycar{
+    from{
+        left: 0px;
+    }
+    to{
+        left: 100%;
+    }
+}

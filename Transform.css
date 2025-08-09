@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.demo{
+    color: white;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    /* transform: translate(100px,20px); */
+    /* transform: skew(20deg,45deg); */
+    /* transform: scale(1.5,2); */
+    /* transform: rotateX(30deg); */
+    transform: matrix(1.5,20deg,10deg,1,45,20);
+}

@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>Dom Retrieve</title>
+    </head>
+    <body>
+        <p>Paragraph-1</p>
+        <p>Paragraph-2</p>
+        <div class="demo">DemoClass1</div>
+        <div class="demo">DemoClass2</div>
+        <div class="demo">DemoClass3</div>
+        <div id="demo-id">IdClass</div>
+        <script>
+            console.log(document.getElementsByTagName("p"));
+            console.log(document.getElementsByClassName("demo"));
+            console.log(document.getElementById("demo-id"));
+            console.log(document.querySelector("p"));
+            console.log(document.querySelectorAll("p"));
+            console.log(document.getElementsByClassName("demo")[0].innerText);
+            document.getElementsByClassName("demo")[0].innerText="Uma";
+        </script>
+    </body>
+</html>

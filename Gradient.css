@@ -1,0 +1,25 @@
+.first{
+    /* Linear-Gradient */
+    width: 400px;
+    height: 400px;
+    background-image: linear-gradient(blue,greenyellow,black);
+}
+.second{
+    /* Radial-Gradient */
+    width: 400px;
+    height: 400px;
+    background-image: repeating-radial-gradient(red 5%,yellow 10%,green 15%);
+}
+.third{
+    /* Conic-Gradient */
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background-image: conic-gradient(red,green,yellow);
+}
+.fourth{
+    /* Radial-Gradient */
+    width: 400px;
+    height: 400px;
+    background-image: radial-gradient(red,yellow ,green 60%);
+}

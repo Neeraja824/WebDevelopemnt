@@ -1,0 +1,51 @@
+.demo{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    animation-name: Myanimation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in;
+    animation-direction: reverse;
+    position: relative;
+}
+.demo1{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(226, 116, 43);
+    animation-name: Myanimation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+    position: relative;
+}
+.demo2{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(226, 43, 174);
+    animation-name: Myanimation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-timing-function: linear;
+    position: relative;
+}
+.demo3{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(43, 226, 89);
+    animation-name: Myanimation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    position: relative;
+}
+
+@keyframes Myanimation{
+    0%{
+        left: 0px;
+    }
+    100%{
+        left: 500px;
+    }
+}

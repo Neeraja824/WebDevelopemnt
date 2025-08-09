@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Strings,Objects and Date Methods</title>
+        <script>
+        // String Methods
+        s=" THUBH "
+        console.log(s.length)
+        console.log(s.toLowerCase())
+        console.log(s.toUpperCase())
+        console.log(s.indexOf("H"))
+        console.log(s.lastIndexOf("H"))
+        console.log(s.replace("H",23))
+        console.log(s.replaceAll("H",23))
+        console.log(s.split())
+        console.log(s.trim(" "))
+        // Objects
+        var d={}
+        d[100]=2,
+        d["THUB"]=50
+        console.log(d)
+        console.log(Object.keys(d))
+        console.log(Object.values(d))
+        console.log(Object.entries(d))
+        Object.entries(d).map(ele =>{
+            console.log("KEY is: ",ele[0],"VALUE is: ",ele[1])
+        })
+        // Date
+        var n=new Date();
+        console.log(n)
+        console.log("Date:",n.getDate())
+        console.log("Day:",n.getDay())
+        console.log("Month:",n.getMonth())
+        console.log("Year:",n.getFullYear())
+        console.log("Date:",n.getHours())
+        console.log("Minutes:",n.getMinutes())
+        console.log("Seconds:",n.getSeconds())
+        </script>
+    </head>
+    <body>
+    </body>
+</html>

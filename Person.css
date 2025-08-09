@@ -1,0 +1,421 @@
+.person{
+    width: 1000px;
+    height: 1000px;
+    border: 2px solid black;
+}
+.head{
+    position: relative;
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+    border: 1px solid black;
+    top: 80px;
+    left: 300px;
+    z-index: 2;
+    background-color: #f9cca4;
+}
+.hair{
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    border: 1px solid black;
+    border-radius: 100%;
+    top: 60px;
+    left: 308px;
+    z-index: 1;
+    background-color: black;
+}
+.eye1{
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: 40px;
+    left: 20px;
+    background-color: white;
+}
+.eye2{
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: 40px;
+    right: 20px;
+    background-color: white;
+}
+.c1{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: 5px;
+    left: 3px;
+    background-color: black;
+}
+.c2{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: 5px;
+    right: 3px;
+    background-color: black;
+}
+.b1{
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: 5px;
+    left: 3px;
+    background-color: white;
+}
+.b2{
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: 5px;
+    right: 3px;
+    background-color: white;
+}
+.mouth{
+    position: absolute;
+    width: 45px;
+    height: 20px;
+    border: 1px solid black;
+    top: 90px;
+    left: 40px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: tomato;
+}
+.r1{
+    position: absolute;
+    width: 44px;
+    height: 5px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 3px;
+}
+.nose{
+    position: absolute;
+    width: 4px;
+    height: 20px;
+    border: 1px solid black;
+    top: 57px;
+    left: 63px;
+    border-radius: 8px;
+}
+.e1{
+    position: absolute;
+    width: 20px;
+    height: 30px;
+    border: 1px solid black;
+    top: 130px;
+    left: 290px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    background-color: #f9cca4;
+}
+.e2{
+   position: absolute;
+   width: 20px;
+   height: 30px;
+   border: 1px solid black;
+   background-color: #f9cca4;
+   top: 130px;
+   left: 438px;
+   border-top-right-radius: 30px;
+   border-bottom-right-radius: 30px;
+}
+.neck{
+    position: absolute;
+    width: 45px;
+    height: 50px;
+    border: 1px solid black;
+    top: 200px;
+    left: 350px;
+    background-color: #f9cca4;
+}
+.body{
+    position: absolute;
+    width: 180px;
+    height: 150px;
+    border: 1px solid black;
+    top: 250px;
+    left: 285px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: lightcoral;
+}
+.ha1{
+    position: absolute;
+    width: 60px;
+    height: 45px;
+    border: 1px solid black;
+    top: 250px;
+    left: 225px;
+    background-color: lightcoral;
+}
+.ha2{
+    position: absolute;
+    width: 60px;
+    height: 45px;
+    border: 1px solid black;
+    top: 250px;
+    left: 465px;
+    background-color: lightcoral;
+}
+.l1{
+    position: absolute;
+    width: 0px;
+    height: 150px;
+    border: 2px solid black;
+    left: 90px;
+}
+.belt{
+    position: absolute;
+    width: 180px;
+    height: 18px;
+    border: 1px solid black;
+    top: 400px;
+    left: 285px;
+    border-radius: 50px;
+    background-color: brown;
+}
+.d1{
+    position: absolute;
+    width: 40px;
+    height: 18px;
+    border: 1px solid black;
+    left: 72px;
+    background-color: goldenrod;
+}
+.short{
+    position: absolute;
+    width: 180px;
+    height: 150px;
+    border: 1px solid black;
+    top: 415px;
+    left: 285px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: gray;
+}
+.l2{
+    position: absolute;
+    width: 0px;
+    height: 75px;
+    border: 2px solid black;
+    top: 73px;
+    left: 85px;
+}
+.han1{
+    position: absolute;
+    width: 110px;
+    height: 30px;
+    border: 1px solid black;
+    right: 60px;
+    top: 5px;
+    background-color: #f9cca4;
+}
+.han2{
+    position: absolute;
+    width: 110px;
+    height: 30px;
+    border: 1px solid black;
+    left: 60px;
+    top: 5px;
+    background-color: #f9cca4;
+}
+.leg1{
+    position: absolute;
+    width: 40px;
+    height: 150px;
+    border: 1px solid black;
+    left: 310px;
+    top: 565px;
+    background-color: #f9cca4;
+}
+.leg2{
+    position: absolute;
+    width: 40px;
+    height: 150px;
+    border: 1px solid black;
+    left: 400px;
+    top: 565px;
+    background-color: #f9cca4;
+}
+.s1{
+    position: absolute;
+    width: 50px;
+    height: 40px;
+    border: 1px solid black;
+    left: 305px;
+    top: 715px;
+    background-color: brown;
+    border-radius: 5px;
+}
+.s2{
+    position: absolute;
+    width: 50px;
+    height: 40px;
+    border: 1px solid black;
+    left: 395px;
+    top: 715px;
+    background-color: brown;
+    border-radius: 5px;
+}
+.sc1{
+    position: absolute;
+    width: 40px;
+    height: 35px;
+    border: 1px solid black;
+    left: 310px;
+    top: 680px;
+    background-color: white;
+}
+.sc2{
+    position: absolute;
+    width: 40px;
+    height: 35px;
+    border: 1px solid black;
+    left: 400px;
+    top: 680px;
+    background-color: white;
+}
+.hand1{
+    position: absolute;
+    width: 50px;
+    height: 40px;
+    border: 1px solid black;
+    top: 250px;
+    left: 63px;
+    background-color: #f9cca4;
+    border-radius: 5px;
+}
+.hand2{
+    position: absolute;
+    width: 50px;
+    height: 40px;
+    border: 1px solid black;
+    top: 250px;
+    left: 633px;
+    background-color: #f9cca4;
+    border-radius: 5px;
+}
+.f1{
+    position: absolute;
+    width: 35px;
+    height: 8px;
+    border: 1px solid black;
+    right: 50px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #f9cca4;
+}
+.f2{
+    position: absolute;
+    width: 32px;
+    height: 8px;
+    border: 1px solid black;
+    top: 10px;
+    right: 50px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #f9cca4;
+}
+.f3{
+    position: absolute;
+    width: 32px;
+    height: 8px;
+    border: 1px solid black;
+    top: 20px;
+    right: 50px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #f9cca4;
+}
+.f4{
+    position: absolute;
+    width: 32px;
+    height: 8px;
+    top: 30px;
+    right: 50px;
+    border: 1px solid black;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #f9cca4;
+}
+.f5{
+    position: absolute;
+    width: 9px;
+    height: 30px;
+    border: 1px solid black;
+    top: -33px;
+    left: 20px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    background-color: #f9cca4;
+}
+.fa1{
+    position: absolute;
+    width: 35px;
+    height: 8px;
+    border: 1px solid black;
+    left: 50px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: #f9cca4;
+}
+.fa2{
+    position: absolute;
+    width: 32px;
+    height: 8px;
+    border: 1px solid black;
+    top: 10px;
+    left: 50px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: #f9cca4;
+}
+.fa3{
+    position: absolute;
+    width: 32px;
+    height: 8px;
+    border: 1px solid black;
+    top: 20px;
+    left: 50px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: #f9cca4;
+}
+.fa4{
+    position: absolute;
+    width: 32px;
+    height: 8px;
+    top: 30px;
+    left: 50px;
+    border: 1px solid black;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: #f9cca4;
+}
+.fa5{
+    position: absolute;
+    width: 9px;
+    height: 30px;
+    border: 1px solid black;
+    top: -33px;
+    left: 20px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    background-color: #f9cca4;
+}

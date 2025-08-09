@@ -1,0 +1,24 @@
+/* Red shades */
+.red1 { color: red; }
+.red2 { color: rgba(255, 0, 0, 0.7); }
+.red3 { color: hsl(0, 100%, 50%); }
+
+/* Blue shades */
+.blue1 { color: blue; }
+.blue2 { color: rgba(0, 0, 255, 0.6); }
+.blue3 { color: hsl(240, 100%, 50%); }
+
+/* Green shades */
+.green1 { color: green; }
+.green2 { color: rgba(0, 128, 0, 0.5); }
+.green3 { color: hsl(120, 100%, 30%); }
+
+/* Orange shades */
+.orange1 { color: orange; }
+.orange2 { color: rgba(255, 165, 0, 0.5); }
+.orange3 { color: hsl(39, 100%, 50%); }
+
+/* Purple shades */
+.purple1 { color: purple; }
+.purple2 { color: rgba(128, 0, 128, 0.5); }
+.purple3 { color: hsl(300, 100%, 25%); }

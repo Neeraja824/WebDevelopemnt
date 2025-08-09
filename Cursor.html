@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Cursor</title>
+        <link rel="stylesheet" href="./Cursor.css">
+    </head>
+    <body>
+        <div class="circle">
+            <div class="dot"></div>
+        </div>
+        <script>
+            const circle = document.querySelector('.circle');
+            const dot = document.querySelector('.dot');
+            document.addEventListener('mousemove', function(e) {
+            const mouseX = e.clientX;
+            const mouseY = e.clientY;
+            circle.style.transform = `translate(${mouseX - 25}px, ${mouseY - 25}px)`;
+            });
+        </script>
+    </body>
+</html>
