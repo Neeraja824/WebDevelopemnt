@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Control</title>
+    <style>
+        body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        background-image: url("background.jpg");   
+        background-size: cover;
+        background-position: center;
+    }
+
+        h1 {
+            color: white;
+            text-align: center;
+        }
+
+        #car {
+            position: absolute;
+            top: 200px;
+            left: 0;
+            width: 600px;
+            height: 600px;
+        }
+        .controls {
+            position: absolute;
+            top: 15%;
+            left: 50%;
+            transform: translate(-50%, -30%);
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 8px;
+            font-size: 16px;
+            border-radius: 10px;
+        }
+    </style>
+    <script>
+        let car;
+        let position = 0;
+        let moveInterval;
+        window.onload = () => {
+            car = document.getElementById("car");
+        };
+
+        function start() {
+            clearInterval(moveInterval);
+            moveInterval = setInterval(() => {
+                position += 5;
+                car.style.left = position + "px";
+            }, 50);
+        }
+
+        function stop() {
+            clearInterval(moveInterval);
+        }
+
+        function reverse() {
+            clearInterval(moveInterval);
+            moveInterval = setInterval(() => {
+                position -= 5;
+                car.style.left = position + "px";
+            }, 50);
+        }
+
+        function restart() {
+            clearInterval(moveInterval);
+            position = 0;
+            car.style.left = "0px";
+        }
+    </script>
+</head>
+<body>
+    <h1>Please use this navigation</h1>
+    <img src="car1.png" id="car" alt="car">
+    <div class="controls">
+        <button onclick="start()">Start</button>
+        <button onclick="stop()">Stop</button>
+        <button onclick="reverse()">Reverse</button>
+        <button onclick="restart()">Restart</button>
+    </div>
+</body>
+</html>
